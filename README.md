@@ -2,7 +2,7 @@
 
 无需启动《文明 VI》游戏本体、无需开图刷重开，直接调用本地《风云变幻》原版地图脚本运行库，在桌面端**多进程并发离线筛选**指定自然奇观与精确距离的开局地图种子，并支持**交互式六边形地图预览**。
 
-> **直接下载**：[点击下载 文明VI离线种子筛选器.exe（v2.2.2）](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest/download/%E6%96%87%E6%98%8EVI%E7%A6%BB%E7%BA%BF%E7%A7%8D%E5%AD%90%E7%AD%9B%E9%80%89%E5%99%A8.exe) ｜ 或前往 [Releases 发布页](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest) 查看版本信息，下载后双击即可运行。
+> **直接下载**：[点击下载 Civ6-Offline-Seed-Finder.exe（v2.2.2）](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest/download/Civ6-Offline-Seed-Finder.exe) ｜ 或前往 [Releases 发布页](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest) 下载，下载后双击即可运行。
 
 ---
 
@@ -29,7 +29,7 @@
 
 ### 使用方法
 
-1. 下载并双击运行 `文明VI离线种子筛选器.exe`。
+1. 下载并双击运行 `Civ6-Offline-Seed-Finder.exe`。
 2. 程序会自动识别 Steam 游戏目录；若未自动识别，点击右上角 **「选择游戏目录」** 手动定位到 `Sid Meier's Civilization VI` 根目录。
 3. 在左侧设置好玩家领袖、目标自然奇观、移民到奇观距离、地图与气候条件、并发计算进程数，点击 **「开始筛选」**。
 4. 命中后可在右侧查看完整参数与 **「地图预览」**，点击 **「复制」** 或 **「导出文本」**，随后打开《文明 VI》→ 创建游戏 → 高级设置，按参数与两项种子填入即可开局。
