@@ -8,9 +8,9 @@
 
 | 版本名称 | 最新版本 | 核心定位 | 下载链接 |
 | :--- | :--- | :--- | :--- |
-| **双奇观版** | **v2.3.7** | **梦幻开局进阶**：支持首分城吃第二奇观，自动规划陆地路线与分城点位 | [点击下载 Civ6-Offline-Seed-Finder-Two-Wonders.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.3.7/Civ6-Offline-Seed-Finder-Two-Wonders.exe) |
-| **标准版** | **v2.2.8** | **经典全能**：支持 1~N 格范围自定义筛选、奇观偏好推荐排序 | [点击下载 Civ6-Offline-Seed-Finder.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.2.8/Civ6-Offline-Seed-Finder.exe) |
-| **单奇观贴脸回滚版** | **v2.2.7** | **极简贴脸**：界面极简，强制锁定移民距奇观恰好 1 格贴脸 | [点击下载 Civ6-Offline-Seed-Finder-Single-Adjacent.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.2.7/Civ6-Offline-Seed-Finder-Single-Adjacent.exe) |
+| **双奇观版** | **v2.3.8** | **梦幻开局进阶**：支持首分城吃第二奇观，自动规划陆地路线与分城点位 | [点击下载 Civ6-Offline-Seed-Finder-Two-Wonders.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.3.8/Civ6-Offline-Seed-Finder-Two-Wonders.exe) |
+| **标准版** | **v2.2.10** | **经典全能**：支持 1~N 格范围自定义筛选、奇观偏好推荐排序 | [点击下载 Civ6-Offline-Seed-Finder.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.2.10/Civ6-Offline-Seed-Finder.exe) |
+| **单奇观贴脸回滚版** | **v2.2.7** | **极简贴脸**：界面极简，强制锁定移民距奇观恰好 1 格贴脸（构建 2.2.7.4） | [点击下载 Civ6-Offline-Seed-Finder-Single-Adjacent.exe](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.2.7/Civ6-Offline-Seed-Finder-Single-Adjacent.exe) |
 
 > 提示：前往 [Releases 汇总页](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases) 可查看全部版本的更新日志与历史包。下载单文件 `.exe` 后无需安装，双击即可运行。
 
@@ -24,7 +24,7 @@
 ┌────────────────────────────────────────────────────────────────────────┐
 │                        文明 VI 离线种子筛选器                          │
 ├───────────────────┬────────────────────┬───────────────────────────────┤
-│    双奇观版 (v2.3.7)   │    标准版 (v2.2.8)  │    单奇观贴脸回滚版 (v2.2.7)   │
+│    双奇观版 (v2.3.8)   │   标准版 (v2.2.10)   │    单奇观贴脸回滚版 (v2.2.7)   │
 ├───────────────────┼────────────────────┼───────────────────────────────┤
 │ • 首都贴脸主奇观   │ • 首都单奇观目标   │ • 首都单奇观贴脸               │
 │ • 智能规划第二奇观 │ • 自定义恰好/最多  │ • 距离锁定恰好 1 格            │
@@ -33,17 +33,17 @@
 └───────────────────┴────────────────────┴───────────────────────────────┘
 ```
 
-### 1. 双奇观版（v2.3.7）—— 追求极致的双奇观起飞
+### 1. 双奇观版（v2.3.8）—— 追求极致的双奇观起飞
 - **首分城与第二奇观联动**：不仅保证开局移民贴脸第一奇观，还可指定第二自然奇观（或任意奇观）并限制距开局移民的最大距离（如 8~10 格以内）。
 - **智能点位与陆路寻径**：内置 A* 寻径算法，自动校验从首都出发是否有陆路通达第二奇观，并自动筛选出**拥有淡水、与首都保持法定间距、三环内能吃到奇观加成**的最佳首分城坐标。
 - **预览高亮指引**：在六边形地图预览中，分城位置、行进路线、奇观三环收益格均有醒目高亮标注。
 
-### 2. 标准版（v2.2.8）—— 功能全面的主力工具
+### 2. 标准版（v2.2.10）—— 功能全面的主力工具
 - **灵活的距离筛选模式**：支持「恰好 N 格」或「最多 N 格」，无论是想要 1 格绝对贴脸，还是 3 格以内三环借地，均可自如设定。
 - **奇观推荐排序**：基于所选文明领袖的原版出生偏好（平原、丘陵、草甸、河流、沿海等），动态估算所有奇观的落地相性与命中概率，按难易度直观排序。
 - **全模式全参数联动**：完美支持灾害强度 0~4 级调节、天启模式联动、全官方地图类型与各大游戏模式。
 
-### 3. 单奇观贴脸回滚版（v2.2.7）—— 专为贴脸党打造的极简版本
+### 3. 单奇观贴脸回滚版（v2.2.7 · 构建 2.2.7.4）—— 专为贴脸党打造的极简版本
 - **界面极致精简**：去除了距离微调等控件，参数固定为「移民到奇观恰好 1 格」，开局即贴脸。
 - **轻巧零负担**：适合只认准 1 格神图、不想在距离和子项上纠结的爽游玩家。
 
