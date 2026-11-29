@@ -2,14 +2,16 @@
 
 无需启动《文明 VI》游戏本体、无需开图刷重开，直接调用本地《风云变幻》原版地图脚本运行库，在桌面端**多进程并发离线筛选**指定自然奇观与精确距离的开局地图种子，并支持**交互式六边形地图预览**。
 
-> **直接下载**：[点击下载 Civ6-Offline-Seed-Finder.exe（v2.2.2）](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest/download/Civ6-Offline-Seed-Finder.exe) ｜ 或前往 [Releases 发布页](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest) 下载，下载后双击即可运行。
+> **直接下载（标准版）**：[点击下载 Civ6-Offline-Seed-Finder.exe（v2.2.6）](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/latest/download/Civ6-Offline-Seed-Finder.exe)  
+> **Beta 测试版（双奇观版）**：[点击下载 Civ6-Offline-Seed-Finder-Two-Wonders-Beta.exe（v2.3.4-beta）](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases/download/v2.3.4-beta/Civ6-Offline-Seed-Finder-Two-Wonders-Beta.exe) ｜ 前往 [Releases 发布页](https://github.com/Loquacious-Q/civ6-offline-seed-finder/releases) 查看全部版本。
 
 ---
 
 ## 核心特性
 
 - **原版脚本离线还原**：直接调用本地游戏目录中的 `HavokScript_FinalRelease.dll`、XML 配置与规则数据库，筛出的「地图随机种子」与「游戏随机种子」和游戏内新建单人游戏结果一致。
-- **精确奇观与距离筛选**：支持全官方自然奇观检索，可精确设定「移民到目标奇观距离」（如 `1 格` 贴脸开局），并可选「保留全部自然奇观」或「仅勾选目标奇观」。
+- **精确奇观与距离筛选**：支持全官方自然奇观检索，可精确设定「移民到目标奇观距离」（支持「恰好」或「最多」`N 格`），支持「按奇观推荐排序」与命中难度预估，并可选「保留全部自然奇观」或「仅勾选目标奇观」。
+- **双奇观筛选（Beta 版）**：支持勾选「首分城吃第二奇观」，设定第二目标奇观（或任意奇观）及距移民最大格数，自动校验首都陆地可达路线与合规首分城点位并在地图预览中标示。
 - **完整开局条件配置**：
   - 支持《风云变幻》官方随机地图脚本（盘古大陆、大陆、群岛、岛屿板块、内海、千湖、镜像等）及对应地图尺寸。
   - 支持指定或随机电脑对手、城邦数量、启动位置（平衡 / 标准 / 传奇 / 镜像）、资源、世界纪元、温度、降雨量、海平面、灾害强度（0–4 级）、起始时代与官方游戏模式（天启、秘密结社、动荡时代、英雄与传奇、垄断与公司等）。
